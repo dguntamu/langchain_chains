@@ -1,0 +1,5 @@
+1.) Create a new virtual environment
+    > python3 -m venv <venv-name>
+2.) Activate virtual environment
+    > source <venv-name>/bin/activate  (OR)
+    > <venv-name>\scripts\Activate
